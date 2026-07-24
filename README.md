@@ -1,5 +1,3 @@
-# Cityflo-Bus-Service
-Exploratory data analysis of a synthetic CityFlo-style bus service dataset across 6 Indian metro cities — covering data cleaning, statistical analysis, and dashboard-ready KPIs.
 # CityFlo Bus Service — Metro Cities: EDA Project
 
 Exploratory data analysis of a synthetic, trip-level dataset for a premium AC bus service
